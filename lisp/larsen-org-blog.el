@@ -81,6 +81,21 @@
               (apply orig-fun args)
               (larsen/rsync-blog)))
 
+
+(larsen/advice-remove-all 'org-static-blog-get-post-summary)
+
+(advice-add 'org-static-blog-get-post-summary :override
+            (lambda (post-filename)
+              (concat
+               "<div class=\"post-date\">"
+               (format-time-string (org-static-blog-gettext 'date-format) (org-static-blog-get-date post-filename))
+               "</div>"
+               "<h2 class=\"post-title\">"
+               "<a href=\"" (org-static-blog-get-post-url post-filename) "\">"
+               (org-static-blog-get-title post-filename) "</a>"
+               "</h2>\n"
+               (org-static-blog-post-taglist post-filename))))
+
 ;; Redefining a function because there are no templates
 ;; Should probably be an advice
 
