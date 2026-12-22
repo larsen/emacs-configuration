@@ -120,7 +120,6 @@
          ("https://caitlinhudon.com/feed/" data)
          ("https://www.locallyoptimistic.com/index.xml" data)
          ("https://meltano.com/blog/feed/" data etl)
-         ("https://planet.postgresql.org/rss20.xml" data postgresql)
          ("http://www.cs.cmu.edu/~pavlo//blog/feed.xml" data distributed-systems)
          ("http://dbmsmusings.blogspot.com/feeds/posts/default" data distributed-systems)
          ("https://junkcharts.typepad.com/junk_charts/atom.xml" stats)
@@ -156,7 +155,6 @@
          ;; Comics
          ("http://xkcd.com/atom.xml" comics dailycomic)
          ("http://blog.xkcd.com/feed/" comics books)
-         ("http://www.smbc-comics.com/rss.php" comics)
          ("http://feeds.feedburner.com/wondermark" comics)
          ("http://www.phdcomics.com/gradfeed.php" comics)
          ("http://abstrusegoose.com/atomfeed.xml" comics)
@@ -270,6 +268,7 @@
          ("https://blog.szczepan.org/feed/feed.xml" math cs emacs)
          ("https://caolan.uk/feed/notes/")
          ("https://www.tbray.org/ongoing/ongoing.atom")
+         ("https://buttondown.com/edyong209/rss")
 
          ;; misc stuff
          ("http://usesthis.com/feed/" setup)
