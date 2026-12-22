@@ -54,8 +54,11 @@
                              (browse-url link))))))))
 
 (use-package elfeed-webkit
-  :ensure
+  :ensure t
   :bind (:map elfeed-show-mode-map
               ("%" . elfeed-webkit-toggle)))
+
+(use-package elfeed-goodies
+  :ensure t)
 
 (provide 'larsen-elfeed)
