@@ -63,6 +63,7 @@
          ("https://chrispenner.ca/atom.xml" haskell programming fp)
          ("https://blog.poisson.chat/rss.xml" haskell programming fp)
          ("http://conal.net/blog/feed" haskell programming)
+         ("https://blog.romes.pt/rss.xml" haskell programming)
 
          ;; Programming – Lisp
          ("http://planet.lisp.org/rss20.xml" lisp fp programming)
@@ -352,6 +353,7 @@
          ("https://artemis.sh/feed.xml" maybe)
          ("https://rwmj.wordpress.com/feed/" maybe)
          ("https://utcc.utoronto.ca/~cks/space/blog/?atom" maybe programming)
+         ("https://www.oldstyletales.com/blog-feed.xml" maybe books)
 
          ;; suggested by Dan Luu -- 2016/05/03
          ("http://blog.nullspace.io/feed.xml" danluu maybe)
